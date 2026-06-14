@@ -1,0 +1,58 @@
+{
+  "model": "rrn",
+  "embed_dim": 64,
+  "state_dim": 64,
+  "num_bounces": 8,
+  "num_layers": 2,
+  "num_params": 26770,
+  "num_epochs": 3,
+  "train_time_sec": 335.7625529766083,
+  "best_val_acc": 0.177,
+  "best_epoch": 3,
+  "test_acc": 0.185,
+  "test_loss": 2.2472610814230785,
+  "history": {
+    "train_loss": [
+      2.2631989357471465,
+      2.2595811007817588,
+      2.2568053811391193
+    ],
+    "train_acc": [
+      0.16969791666666667,
+      0.1768125,
+      0.18088541666666666
+    ],
+    "val_loss": [
+      2.2713813516828747,
+      2.2644934729924278,
+      2.2616107653057766
+    ],
+    "val_acc": [
+      0.1715,
+      0.174,
+      0.177
+    ]
+  },
+  "config": {
+    "train_tsv": "../../datasets/LRA/listops-1000/basic_train.tsv",
+    "val_tsv": "../../datasets/LRA/listops-1000/basic_val.tsv",
+    "test_tsv": "../../datasets/LRA/listops-1000/basic_test.tsv",
+    "max_len": 2000,
+    "batch_size": 32,
+    "num_workers": 2,
+    "model": "rrn",
+    "embed_dim": 64,
+    "state_dim": 64,
+    "num_bounces": 8,
+    "num_layers": 2,
+    "num_heads": 4,
+    "dropout": 0.1,
+    "num_epochs": 3,
+    "lr": 0.0002,
+    "weight_decay": 1e-05,
+    "device": "cuda",
+    "seed": 42,
+    "output": "test_rrn.json",
+    "silent": false
+  }
+}

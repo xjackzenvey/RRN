@@ -1,0 +1,55 @@
+{
+  "model": "rrn",
+  "embed_dim": 128,
+  "state_dim": 128,
+  "num_bounces": 12,
+  "num_params": 643341,
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "val_f1_mean": 0.4161904761904762,
+  "test_f1_mean": 0.44701293759512933,
+  "results": [
+    {
+      "seed": 42,
+      "best_val_f1": 0.42238095238095236,
+      "test_score": 0.4493436073059361,
+      "time": 413.18993949890137
+    },
+    {
+      "seed": 43,
+      "best_val_f1": 0.41714285714285715,
+      "test_score": 0.4482020547945205,
+      "time": 419.22577238082886
+    },
+    {
+      "seed": 44,
+      "best_val_f1": 0.40904761904761905,
+      "test_score": 0.4434931506849315,
+      "time": 424.21074867248535
+    }
+  ],
+  "config": {
+    "model": "rrn",
+    "embed_dim": 128,
+    "state_dim": 128,
+    "num_bounces": 12,
+    "dropout": 0.3,
+    "max_len": 256,
+    "min_freq": 2,
+    "batch_size": 128,
+    "epochs": 10,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "num_workers": 4,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "output": "",
+    "silent": false
+  }
+}

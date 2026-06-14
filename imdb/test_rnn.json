@@ -1,0 +1,66 @@
+{
+  "model": "rnn",
+  "embed_dim": 64,
+  "state_dim": 64,
+  "num_bounces": 12,
+  "num_layers": 1,
+  "num_params": 648580,
+  "num_epochs": 5,
+  "train_time_sec": 32.05408263206482,
+  "best_val_acc": 0.50725,
+  "best_epoch": 1,
+  "test_acc": 0.5125,
+  "test_loss": 0.6924712654131993,
+  "history": {
+    "train_loss": [
+      0.6940341741111308,
+      0.6927686058395074,
+      0.6919251465458641,
+      0.6912660645337554,
+      0.6907485507521282
+    ],
+    "train_acc": [
+      0.4980833333333333,
+      0.5034444444444445,
+      0.5069444444444444,
+      0.5050277777777777,
+      0.5093055555555556
+    ],
+    "val_loss": [
+      0.6935942646056886,
+      0.6939484022912525,
+      0.694291993739113,
+      0.6940055981514945,
+      0.6940872281316727
+    ],
+    "val_acc": [
+      0.50725,
+      0.49425,
+      0.49475,
+      0.506,
+      0.50675
+    ]
+  },
+  "config": {
+    "train_csv": "../datasets/imdb_movie_reviews/IMDB_train.csv",
+    "val_csv": "../datasets/imdb_movie_reviews/IMDB_validation.csv",
+    "test_csv": "../datasets/imdb_movie_reviews/IMDB_test.csv",
+    "vocab_size": 10000,
+    "max_len": 512,
+    "batch_size": 64,
+    "model": "rnn",
+    "embed_dim": 64,
+    "state_dim": 64,
+    "num_bounces": 12,
+    "num_layers": 1,
+    "dropout": 0.3,
+    "num_epochs": 5,
+    "lr": 0.0002,
+    "weight_decay": 1e-05,
+    "device": "cuda",
+    "seed": 42,
+    "vocab_path": "vocab.pkl",
+    "output": "test_rnn.json",
+    "silent": false
+  }
+}

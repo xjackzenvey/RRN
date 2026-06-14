@@ -1,0 +1,66 @@
+{
+  "model": "rrn",
+  "embed_dim": 64,
+  "state_dim": 64,
+  "num_bounces": 8,
+  "num_layers": 2,
+  "num_params": 32300,
+  "num_epochs": 5,
+  "train_time_sec": 63.25398063659668,
+  "best_val_acc": 0.119,
+  "best_epoch": 5,
+  "test_acc": 0.109,
+  "test_loss": 4.0099327413341666,
+  "history": {
+    "train_loss": [
+      4.284078239039942,
+      4.121834523298523,
+      4.052070587873459,
+      4.000878512182019,
+      3.97829157859087
+    ],
+    "train_acc": [
+      0.05771111111111111,
+      0.08293333333333333,
+      0.09673333333333334,
+      0.1076,
+      0.11215555555555555
+    ],
+    "val_loss": [
+      4.160525012016296,
+      4.073021996021271,
+      4.016956794261932,
+      3.9858421444892884,
+      3.969773441553116
+    ],
+    "val_acc": [
+      0.0752,
+      0.0892,
+      0.1016,
+      0.1166,
+      0.119
+    ]
+  },
+  "config": {
+    "train_parquet": "../datasets/cifar-100/cifar100/train-00000-of-00001.parquet",
+    "test_parquet": "../datasets/cifar-100/cifar100/test-00000-of-00001.parquet",
+    "batch_size": 128,
+    "img_size": 32,
+    "num_workers": 4,
+    "model": "rrn",
+    "patch_size": 2,
+    "embed_dim": 64,
+    "state_dim": 64,
+    "num_bounces": 8,
+    "num_layers": 2,
+    "num_heads": 4,
+    "dropout": 0.1,
+    "num_epochs": 5,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "device": "cuda",
+    "seed": 42,
+    "output": "test_rrn.json",
+    "silent": false
+  }
+}
